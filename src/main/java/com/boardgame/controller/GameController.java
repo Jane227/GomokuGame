@@ -194,7 +194,7 @@ public class GameController {
      * Handles the computer player's move.
      */
     private void handleComputerMove() {
-        System.out.println("Computer is thinking...");
+        System.out.println("Computers turn...");
         
         try {
             Thread.sleep(1000); // Simulate thinking time
@@ -215,7 +215,7 @@ public class GameController {
      */
     private void handleGameEnd() {
         System.out.println("\n" + gameService.getCurrentBoard());
-        System.out.println("\n=== GAME OVER ===");
+        System.out.println("GAME OVER");
         
         if (gameService.getGameState() == GameState.WON) {
             Player winner = gameService.getWinner();
